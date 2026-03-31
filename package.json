@@ -4,8 +4,5 @@
   },
   "dependencies": {
     "@types/google-apps-script": "^2.0.8"
-  },
-  "devDependencies": {
-    "typescript": "^6.0.2"
   }
 }
